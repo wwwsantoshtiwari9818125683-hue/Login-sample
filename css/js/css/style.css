@@ -1,0 +1,48 @@
+
+/* =====================================
+   AUTHENTICATION MESSAGE COMPONENTS
+===================================== */
+
+.auth-message {
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.6;
+  animation: messageAppear .3s ease;
+}
+
+.auth-message.info {
+  color: #e5c16f;
+  background: rgba(214,173,85,.08);
+  border: 1px solid rgba(214,173,85,.3);
+}
+
+.auth-message.success {
+  color: #a5dfb5;
+  background: rgba(65,160,95,.08);
+  border: 1px solid rgba(65,160,95,.3);
+}
+
+.auth-message.error {
+  color: #ffaaaa;
+  background: rgba(220,70,70,.08);
+  border: 1px solid rgba(220,70,70,.3);
+}
+
+.login-button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@keyframes messageAppear {
+  from {
+    opacity: 0;
+    transform: translateY(-7px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
