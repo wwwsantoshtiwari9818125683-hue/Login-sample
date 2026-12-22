@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings | GOLDEN GATE PRO</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+.settings-wrap{width:100%;max-width:650px;margin:auto}
+.settings-card{
+ background:#15140f;border:1px solid #5d4925;
+ border-radius:20px;padding:30px;
+}
+.settings-card h1{font-size:25px;color:#f5d98d}
+.description{color:#99958b;font-size:12px;margin:10px 0 25px}
+.setting{
+ display:flex;justify-content:space-between;align-items:center;
+ gap:15px;padding:20px 0;border-bottom:1px solid #393328;
+}
+.setting h3{font-size:14px;color:#eee}
+.setting p{font-size:11px;color:#99958b;margin-top:7px}
+.setting input{accent-color:#d6ad55;width:18px;height:18px}
+.back{
+ display:block;text-align:center;margin-top:25px;padding:14px;
+ border:1px solid #5d4925;border-radius:9px;
+ color:#f5d98d;text-decoration:none;font-size:12px;
+}
+</style>
+</head>
+<body>
+<main class="auth-layout">
+<div class="settings-wrap">
+<section class="settings-card">
+ <span class="eyebrow">PERSONAL PREFERENCES</span>
+ <h1>Account Settings</h1>
+ <p class="description">Manage your account preferences.</p>
+
+ <div class="setting">
+  <div>
+   <h3>Email Notifications</h3>
+   <p>Receive account-related email updates.</p>
+  </div>
+  <input type="checkbox" checked>
+ </div>
+
+ <div class="setting">
+  <div>
+   <h3>Security Alerts</h3>
+   <p>Show important security notifications.</p>
+  </div>
+  <input type="checkbox" checked>
+ </div>
+
+ <div class="setting">
+  <div>
+   <h3>Remember Device</h3>
+   <p>Preference for trusted device sign-in.</p>
+  </div>
+  <input type="checkbox">
+ </div>
+
+ <a href="dashboard.html" class="back">← BACK TO DASHBOARD</a>
+</section>
+</div>
+</main>
+</body>
+</html>
