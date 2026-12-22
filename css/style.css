@@ -1,0 +1,65 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #080808;
+  --surface: #14130f;
+  --gold: #d6ad55;
+  --gold-light: #f5d98d;
+  --text: #ffffff;
+  --muted: #99958b;
+  --border: rgba(214,173,85,.22);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 50% 0%, #33250d 0%, transparent 40%),
+    var(--bg);
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 25px;
+  text-align: center;
+}
+
+#app h1 {
+  font-size: clamp(28px, 6vw, 48px);
+  letter-spacing: 5px;
+  font-weight: 800;
+  background: linear-gradient(110deg, #a87925, #ffe5a0, #b8872d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+#app p {
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 3px;
+  margin-top: 15px;
+}
+
+::selection {
+  background: var(--gold);
+  color: #000;
+}
+
+@media (max-width: 600px) {
+  #app h1 {
+    letter-spacing: 3px;
+  }
+}
